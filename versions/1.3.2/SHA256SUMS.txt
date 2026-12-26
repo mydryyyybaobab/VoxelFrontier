@@ -1,0 +1,4 @@
+6c4505088dc17bdc68b10a3357ffe3499fd4784270d68b9c3367ff56866d07a4  VoxelFrontier-Native-1.3.2-Android-ARM64.apk
+9b5153aeae6ac11232f642d8a9619965ebd743192b2496e7219b28509f873713  VoxelFrontier-Native-1.3.2-Linux-x64.zip
+2cb7b36a54f1cf62187e0da53d63adcb4f55065aa45bc8ece3fe82db8ef01303  VoxelFrontier-Native-1.3.2-Source.zip
+1cad6fc3c448b27925f6efaea79e7bf84e1825c603b5698aba4a329035051e5e  VoxelFrontier-Native-1.3.2-Windows-x64.zip

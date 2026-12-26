@@ -1,0 +1,26 @@
+# VoxelFrontier
+
+Нативная воксельная игра на выживание. Одиночный режим и кооператив, процедурные миры, биомы и деревни, строительство, добыча, крафт, торговля и исследование.
+
+## Скачать — Native 1.3.2 (тестовая версия)
+
+| Платформа | Файл |
+| --- | --- |
+| Windows x64 | [Скачать ZIP](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3.2/VoxelFrontier-Native-1.3.2-Windows-x64.zip) |
+| Linux x64 | [Скачать ZIP](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3.2/VoxelFrontier-Native-1.3.2-Linux-x64.zip) |
+| Android ARM64, Android 8+ | [Скачать APK](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3.2/VoxelFrontier-Native-1.3.2-Android-ARM64.apk) |
+| Исходный код | [Скачать ZIP](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3.2/VoxelFrontier-Native-1.3.2-Source.zip) |
+| Контрольные суммы | [SHA256SUMS.txt](versions/1.3.2/SHA256SUMS.txt) |
+
+**Запуск:** распакуйте ZIP в отдельную папку, запустите `VoxelFrontier-Native.exe` (Windows) или `./VoxelFrontier-Native` (Linux). Linux: нужны SDL2, libcurl, libstdc++, glibc >= 2.38. Не запускайте игру от администратора или через sudo.
+
+**Android:** APK имеет тестовую подпись, устанавливается отдельно от предыдущих версий. Не удаляйте старую игру: её миры не переносятся автоматически. Для тестов создайте новый мир; перед изменением существующих сейвов сделайте резервную копию.
+
+**Состояние проверок:** Linux x64 — проверен запуск и создание/сохранение миров в тестовой среде. Windows и Android — сборка, проверка пакетов и структурные тесты; запуск на реальном устройстве пока не подтверждён. Пожалуйста, сообщайте устройство/ОС, версию, шаги воспроизведения и скриншот ошибки (без личных данных) в [Issues](https://github.com/mydryyyybaobab/VoxelFrontier/issues).
+
+## О проекте
+
+Общее ядро C++20/C11, интерфейс Windows C++, Linux Rust, Android Java/JNI. Для одиночной игры интернет не требуется. Для кооператива нужен собственный совместимый Go-хост; не публикуйте ключи комнат и личные сейвы.
+
+Исходники содержат инструкции по сборке и тестам. Архивы распространяются под [AGPLv3](LICENSE), сторонние компоненты сохраняют свои лицензии; см. [NOTICE](NOTICE.md).
+
