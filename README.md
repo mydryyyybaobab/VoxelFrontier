@@ -24,3 +24,14 @@
 
 Исходники содержат инструкции по сборке и тестам. Архивы распространяются под [AGPLv3](LICENSE), сторонние компоненты сохраняют свои лицензии; см. [NOTICE](NOTICE.md).
 
+
+## Предыдущие сборки (для сравнения и воспроизведения багов)
+
+Рекомендуется тестировать 1.3.2. Старые версии не обновляйте поверх существующей установки и не открывайте ими новые сейвы.
+
+| Версия | Windows x64 | Linux x64 | Android ARM64 | Исходники | SHA256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1.3.1 | [ZIP](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3.1/VoxelFrontier-Native-1.3.1-Windows-x64.zip) | [ZIP](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3.1/VoxelFrontier-Native-1.3.1-Linux-x64.zip) | [APK](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3.1/VoxelFrontier-Native-1.3.1-Android-ARM64.apk) | [ZIP](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3.1/VoxelFrontier-Native-1.3.1-Source.zip) | [SHA256](versions/1.3.1/SHA256SUMS.txt) |
+| 1.3 | [ZIP](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3/VoxelFrontier-Native-1.3-Windows-x64.zip) | [ZIP](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3/VoxelFrontier-Native-1.3-Balance-Linux-Rust-x64.zip) | [APK](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3/VoxelFrontier-Native-1.3-Android-ARM64.apk) | [ZIP](https://github.com/mydryyyybaobab/VoxelFrontier/raw/refs/heads/main/versions/1.3/VoxelFrontier-Native-1.3-Source.zip) | [SHA256](versions/1.3/SHA256SUMS.txt) |
+
+**Известные ограничения:** в Android 1.3 возникала ошибка открытия папки миров; в 1.3.1 возможна ошибка записи настроек. 1.3.2 содержит исправления и диагностические сообщения, но требуется проверка на реальных устройствах.
