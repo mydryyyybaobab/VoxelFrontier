@@ -1,0 +1,17 @@
+# Native .inc files contain C11 implementation fragments included by .c sources.
+/voxel-frontier-native/*.inc linguist-language=C
+# Third-party SDL code and pinned dependency archives.
+/voxel-frontier-native/vendor/** linguist-vendored=true
+/voxel-frontier-native/new-loot-rng-table.inc linguist-vendored=true
+# Derived artwork/font/catalog tables and generated fixtures; keep in source for reproducibility.
+/voxel-frontier-native/browser-tiles.h linguist-generated=true
+/voxel-frontier-native/browser-icons.h linguist-generated=true
+/voxel-frontier-native/browser-title.h linguist-generated=true
+/voxel-frontier-native/font.h linguist-generated=true
+/voxel-frontier-native/hud-font-data.h linguist-generated=true
+/voxel-frontier-native/catalog-browser.inc linguist-generated=true
+/voxel-frontier-native/qa/structure-legacy-tables.h linguist-generated=true
+/voxel-frontier-native/qa/structure-crossroads-sites-tables.h linguist-generated=true
+/voxel-frontier-native/qa/legacy-depths-geometry.h linguist-generated=true
+/voxel-frontier-native/qa/legacy-survey-geometry.h linguist-generated=true
+/voxel-frontier-native/qa/*-fixtures.txt linguist-generated=true
